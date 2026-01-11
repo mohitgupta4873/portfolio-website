@@ -23,7 +23,7 @@ const Hero = () => {
                 View My Work
               </a>
               <a 
-                href="https://www.linkedin.com/in/mohit-gupta" 
+                href="https://drive.google.com/file/d/1SAAsKowg6-_Wi3Y_CzXsq9B6y0bSowGo/view?usp=drive_link" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="btn btn-secondary"
@@ -33,7 +33,7 @@ const Hero = () => {
             </div>
             <div className="hero-social">
               <a 
-                href="https://www.linkedin.com/in/mohit-gupta" 
+                href="https://www.linkedin.com/in/mohit-gupta-8607a026b/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="social-link"
@@ -41,7 +41,7 @@ const Hero = () => {
                 <FaLinkedin />
               </a>
               <a 
-                href="https://github.com/mohit4873" 
+                href="https://github.com/mohitgupta4873" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="social-link"
@@ -49,7 +49,7 @@ const Hero = () => {
                 <FaGithub />
               </a>
               <a 
-                href="mailto:mohit.gupta@example.com" 
+                href="mailto:mohitgupta4873@gmail.com" 
                 className="social-link"
               >
                 <FaEnvelope />
@@ -58,9 +58,11 @@ const Hero = () => {
           </div>
           <div className="hero-image">
             <div className="hero-avatar">
-              <div className="avatar-placeholder">
-                MG
-              </div>
+              <img 
+                src="/images/profile-photo.png" 
+                alt="Mohit Gupta" 
+                className="profile-photo"
+              />
             </div>
           </div>
         </div>

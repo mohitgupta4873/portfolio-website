@@ -10,7 +10,7 @@ const Footer = () => {
           <p>B.Tech Chemical Engineering | AI & Entrepreneurship Enthusiast</p>
           <div className="footer-social">
             <a
-              href="https://www.linkedin.com/in/mohit-gupta"
+              href="https://www.linkedin.com/in/mohit-gupta-8607a026b/"
               target="_blank"
               rel="noopener noreferrer"
               className="footer-social-link"
@@ -18,7 +18,7 @@ const Footer = () => {
               <FaLinkedin />
             </a>
             <a
-              href="https://github.com/mohit4873"
+              href="https://github.com/mohitgupta4873"
               target="_blank"
               rel="noopener noreferrer"
               className="footer-social-link"
@@ -26,7 +26,7 @@ const Footer = () => {
               <FaGithub />
             </a>
             <a
-              href="mailto:mohit.gupta@example.com"
+              href="mailto:mohitgupta4873@gmail.com"
               className="footer-social-link"
             >
               <FaEnvelope />
@@ -37,7 +37,7 @@ const Footer = () => {
           <p>
             Made with <FaHeart className="heart-icon" /> by Mohit Gupta
           </p>
-          <p className="footer-id">22CH10040 | IIT Kharagpur</p>
+          <p className="footer-id">22CH10040 | IIT Kharagpur | 📧 mohitgupta4873@gmail.com | 📞 +917004378584</p>
         </div>
       </div>
     </footer>

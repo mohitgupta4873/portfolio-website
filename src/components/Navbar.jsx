@@ -35,7 +35,7 @@ const Navbar = ({ activeSection }) => {
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="nav-container">
         <div className="nav-logo" onClick={() => scrollToSection('hero')}>
-          <span>MG</span>
+          <span>MOHIT</span>
         </div>
         <div className={`nav-menu ${isOpen ? 'active' : ''}`}>
           {navItems.map((item) => (
@@ -61,4 +61,5 @@ const Navbar = ({ activeSection }) => {
 }
 
 export default Navbar
+
 
