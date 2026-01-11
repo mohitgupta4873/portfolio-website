@@ -122,9 +122,10 @@ This project is open source and available under the MIT License.
 - **Name**: Mohit Gupta
 - **Roll Number**: 22CH10040
 - **Institution**: IIT Kharagpur
-- **Email**: mohit.gupta@example.com (update with your actual email)
-- **LinkedIn**: [Mohit Gupta](https://www.linkedin.com/in/mohit-gupta)
-- **GitHub**: [mohit4873](https://github.com/mohit4873)
+- **Email**: mohitgupta4873@gmail.com
+- **Phone**: +917004378584
+- **LinkedIn**: [Mohit Gupta](https://www.linkedin.com/in/mohit-gupta-8607a026b/)
+- **GitHub**: [mohitgupta4873](https://github.com/mohitgupta4873)
 
 ---
 
